@@ -47,7 +47,10 @@ h2{font-family:Unbounded,sans-serif;font-size:34px;letter-spacing:-1px;margin:0 
 .btn.ghost:hover{background:rgba(255,255,255,.08)}
 .svc .card ul{margin:0;padding-left:18px;color:#4A5275}
 .svc .num{width:44px;height:44px;border-radius:12px;background:var(--ink);color:var(--sun);display:flex;align-items:center;justify-content:center;font-family:Unbounded,sans-serif;font-weight:700}
-.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:16px;counter-reset:s;margin:0;padding:0;list-style:none}
+.svc .grid{grid-template-columns:repeat(2,1fr)}
+.steps{display:grid;grid-template-columns:repeat(5,1fr);gap:16px;margin:8px 0 0;padding:0;list-style:none}
+form{grid-template-columns:1fr 1fr!important}
+@media (max-width:760px){.svc .grid,.steps,form{grid-template-columns:1fr!important}}
 .steps li{border-top:3px solid var(--blue);padding-top:14px}
 .steps b{display:block;font-size:17px;margin-bottom:4px}
 .steps span{color:#4A5275}
