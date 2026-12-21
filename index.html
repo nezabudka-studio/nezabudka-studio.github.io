@@ -43,6 +43,22 @@ h2{font-family:Unbounded,sans-serif;font-size:34px;letter-spacing:-1px;margin:0 
 .about .cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:28px}
 .about h3{margin:0 0 6px;font-size:18px}
 .about p{margin:0;color:#4A5275}
+.btn.ghost{background:transparent;color:#fff;box-shadow:inset 0 0 0 2px var(--mist)}
+.btn.ghost:hover{background:rgba(255,255,255,.08)}
+.svc .card ul{margin:0;padding-left:18px;color:#4A5275}
+.svc .num{width:44px;height:44px;border-radius:12px;background:var(--ink);color:var(--sun);display:flex;align-items:center;justify-content:center;font-family:Unbounded,sans-serif;font-weight:700}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:16px;counter-reset:s;margin:0;padding:0;list-style:none}
+.steps li{border-top:3px solid var(--blue);padding-top:14px}
+.steps b{display:block;font-size:17px;margin-bottom:4px}
+.steps span{color:#4A5275}
+.order{background:var(--ink);color:#fff}
+.order .sub{color:#DCE5FF}
+form{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px;max-width:820px}
+label{display:flex;flex-direction:column;gap:6px;font-weight:500;color:var(--mist)}
+input,select,textarea{font:inherit;padding:12px 14px;border-radius:12px;border:1px solid #33407A;background:#16204A;color:#fff}
+textarea{min-height:120px;resize:vertical}
+.full{grid-column:1/-1}
+button.btn{border:0;cursor:pointer;font:inherit;font-weight:700;justify-self:start}
 footer{background:var(--ink);color:var(--mist);padding:48px 0}
 footer .row{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;align-items:center}
 footer a{color:#fff}
@@ -53,24 +69,51 @@ footer a{color:#fff}
 <div class="wrap">
 <nav>
 <a class="brand" href="./"><img src="logo.svg" width="40" height="40" alt="">nezabudka</a>
-<ul><li><a href="#apps">Приложения</a></li><li><a href="#about">О студии</a></li><li><a href="#contacts">Контакты</a></li></ul>
+<ul><li><a href="#services">Услуги</a></li><li><a href="#apps">Приложения</a></li><li><a href="#about">О студии</a></li><li><a href="#order">Заявка</a></li></ul>
 </nav>
 <div class="hero-body">
 <img src="logo.svg" width="220" height="220" alt="Логотип Nezabudka — цветок незабудки">
 <div>
 <h1>nezabudka</h1>
 <div class="tag">APPS · STUDIO</div>
-<p class="lead">Делаем простые и красивые приложения для Android — такие, которые хочется открывать каждый день.</p>
-<a class="btn" href="#apps">Наши приложения</a>
+<p class="lead">Делаем простые и красивые приложения и сайты — для себя и для вашего бизнеса. От идеи до публикации в RuStore и Google Play.</p>
+<div class="links"><a class="btn" href="#order">Обсудить проект</a><a class="btn ghost" href="#apps">Наши приложения</a></div>
 </div>
 </div>
 </div>
 </header>
 
+<section id="services" class="svc">
+<div class="wrap">
+<h2>Услуги</h2>
+<p class="sub">Берёмся за проекты, в которых у нас есть собственный опыт. Оценка — бесплатно.</p>
+<div class="grid">
+<article class="card"><div class="num">01</div><h3>Приложение под ключ</h3><p>Android-приложение для вашего бизнеса: запись к мастеру, каталог, карта лояльности, заказы.</p><ul><li>дизайн и разработка</li><li>вход, уведомления, база данных</li><li>публикация в магазинах</li></ul></article>
+<article class="card"><div class="num">02</div><h3>Публикация в RuStore и Google Play</h3><p>Возьмём на себя всё, на чём обычно застревают.</p><ul><li>аккаунт разработчика и карточка</li><li>политика конфиденциальности</li><li>модерация и закрытый тест Google Play</li></ul></article>
+<article class="card"><div class="num">03</div><h3>Сайт или интернет-магазин</h3><p>Быстрый сайт-визитка, лендинг приложения или магазин с корзиной.</p><ul><li>свой домен и HTTPS</li><li>адаптивно для телефона</li><li>базовое SEO для Яндекса</li></ul></article>
+<article class="card"><div class="num">04</div><h3>Дизайн и оформление</h3><p>Чтобы приложение замечали в магазине.</p><ul><li>логотип и иконка</li><li>скриншоты и баннер</li><li>описание с ключевыми словами</li></ul></article>
+</div>
+</div>
+</section>
+
+<section id="process" class="about">
+<div class="wrap">
+<h2>Как мы работаем</h2>
+<p class="sub">Прозрачно и по шагам — вы всегда знаете, что происходит.</p>
+<ol class="steps">
+<li><b>Заявка</b><span>Расскажите о задаче в форме ниже.</span></li>
+<li><b>Оценка</b><span>Уточним детали, назовём срок и стоимость.</span></li>
+<li><b>Дизайн</b><span>Покажем, как всё будет выглядеть, до разработки.</span></li>
+<li><b>Разработка</b><span>Собираем и показываем промежуточные версии.</span></li>
+<li><b>Публикация</b><span>Выпускаем в магазины и остаёмся на связи.</span></li>
+</ol>
+</div>
+</section>
+
 <section id="apps">
 <div class="wrap">
-<h2>Приложения</h2>
-<p class="sub">Все приложения бесплатные и доступны в RuStore.</p>
+<h2>Наши приложения</h2>
+<p class="sub">Это и наше портфолио: всё ниже мы сделали и выпустили сами. Приложения бесплатные и доступны в RuStore.</p>
 <div class="grid">
 <article class="card"><div class="ic" style="background:#3D63E0">N</div><h3>NaTa — друзья для питомцев</h3><p>Профиль питомца, QR-адресник на ошейник, друзья и помощь приютам.</p><div class="links"><a href="https://natapets.com/">Сайт</a><a href="https://natapets.com/app/">Открыть в браузере</a></div></article>
 <article class="card"><div class="ic" style="background:#8A6CFF">M</div><h3>Mira — планер, календарь, привычки</h3><p>Календарь, задачи, привычки, фокус и заметки — одно приложение вместо десяти.</p><div class="links"><a href="https://www.rustore.ru/catalog/app/ru.nezabudka.mira">RuStore</a></div></article>
@@ -92,6 +135,26 @@ footer a{color:#fff}
 </div>
 </div>
 </section>
+
+<section id="order" class="order">
+<div class="wrap">
+<h2>Обсудить проект</h2>
+<p class="sub">Опишите задачу — ответим на почту в течение рабочего дня и бесплатно оценим проект.</p>
+<form id="f">
+<label>Имя<input name="name" required autocomplete="name"></label>
+<label>Как с вами связаться<input name="contact" required placeholder="почта, телефон или Telegram"></label>
+<label class="full">Что нужно<select name="service"><option>Приложение под ключ</option><option>Публикация в RuStore и Google Play</option><option>Сайт или интернет-магазин</option><option>Дизайн и оформление</option><option>Другое</option></select></label>
+<label class="full">О проекте<textarea name="about" required placeholder="Чем занимается бизнес, что должно уметь приложение или сайт, желаемые сроки"></textarea></label>
+<button class="btn" type="submit">Отправить заявку</button>
+</form>
+<p class="sub" style="margin-top:20px">Или напишите напрямую: <a style="color:#fff" href="mailto:nezabudka.corp@gmail.com">nezabudka.corp@gmail.com</a></p>
+</div>
+</section>
+<script>
+document.getElementById('f').addEventListener('submit',function(e){e.preventDefault();var d=new FormData(this);
+var body='Имя: '+d.get('name')+'\nСвязь: '+d.get('contact')+'\nУслуга: '+d.get('service')+'\n\n'+d.get('about');
+location.href='mailto:nezabudka.corp@gmail.com?subject='+encodeURIComponent('Заявка с сайта: '+d.get('service'))+'&body='+encodeURIComponent(body);});
+</script>
 
 <footer id="contacts">
 <div class="wrap row">
